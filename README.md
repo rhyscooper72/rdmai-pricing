@@ -1,4 +1,4 @@
-# RDMAI WS 2026/27 · Team "Pricing 1" · Pricing for LOLA
+# RDMAI 2026/27 · Team "Pricing 1" · Pricing for LOLA
 
 **Question:** Do professionals think a student discount is fair, and does it help if we explain why?
 
