@@ -1,0 +1,6 @@
+name,block,construct,text,scale,reverse,source
+fair,outcome,perceived fairness,"This price is fair.",1-7 agree,no,[source to open before use]
+rent,outcome,intention to rent,"I would still rent gear on LOLA.",1-7 agree,no,[source to open before use]
+trust,outcome,trust in LOLA,"I trust LOLA to set fair prices.",1-7 agree,no,[source to open before use]
+check_offer,check,manipulation check,"What did the price screen show?",choice,no,
+check_setter,check,manipulation check,"Who set the price?",choice,no,
