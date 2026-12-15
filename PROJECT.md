@@ -1,5 +1,5 @@
 # PROJECT.md (copy to CLAUDE.md)
-Team [name], RDMAI WS 2026/27. Client: LOLA, peer-to-peer equipment rental, Vienna.
+Team "Pricing 1", RDMAI 2026/27. Client: LOLA, peer-to-peer equipment rental, Vienna.
 Question: do professionals find a student discount fair, and does giving a reason help?
 Read first: research_design.md, claims_ledger.md, experiment/design.csv.
 Rules: propose a plan before changing files. Show evidence for every check.
