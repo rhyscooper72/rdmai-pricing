@@ -1,0 +1,15 @@
+# Keys
+.Renviron
+.env
+
+# Data never goes to Git, only the notes do
+data/*
+!data/DATA_NOTES.md
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+__pycache__/
+.DS_Store
