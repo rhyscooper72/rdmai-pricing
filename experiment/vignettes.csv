@@ -1,0 +1,7 @@
+cell,offer,setter,factor_line_offer,factor_line_setter,text
+1,same_price,owner,Price per day: EUR 60 for everyone.,The owner set this price.,Price per day: EUR 60 for everyone. The owner set this price.
+2,same_price,agent,Price per day: EUR 60 for everyone.,LOLA's pricing agent set this price.,Price per day: EUR 60 for everyone. LOLA's pricing agent set this price.
+3,discount_no_reason,owner,Price per day: EUR 60. Students pay EUR 48.,The owner set this price.,Price per day: EUR 60. Students pay EUR 48. The owner set this price.
+4,discount_no_reason,agent,Price per day: EUR 60. Students pay EUR 48.,LOLA's pricing agent set this price.,Price per day: EUR 60. Students pay EUR 48. LOLA's pricing agent set this price.
+5,discount_reason,owner,"Price per day: EUR 60. Students pay EUR 48, because students rent less often and have less money.",The owner set this price.,"Price per day: EUR 60. Students pay EUR 48, because students rent less often and have less money. The owner set this price."
+6,discount_reason,agent,"Price per day: EUR 60. Students pay EUR 48, because students rent less often and have less money.",LOLA's pricing agent set this price.,"Price per day: EUR 60. Students pay EUR 48, because students rent less often and have less money. LOLA's pricing agent set this price."
